@@ -98,3 +98,7 @@ harmless.
 
 BSD 3-Clause, like the MAME files it changes; see `LICENSE`.
 `third_party/blob-2.0.5-pre2.tar.gz` is GPL, see the `COPYING` file inside it.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
